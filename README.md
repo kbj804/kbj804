@@ -1,6 +1,12 @@
-### 안녕하세요, 백엔드 개발자입니다 👋
+English | [한국어](https://github.com/kbj804/kbj804/blob/main/README.ko.md)
 
-- 회원·결제·커머스 백엔드를 만들고 운영합니다. 결제, 정산, 주문 도메인을 주로 다룹니다.
-- AI 이미지 생성 서비스의 백엔드와 에디터 기능을 개발합니다.
+### Hi, I'm a backend developer 👋
 
-**Stack** · Python (FastAPI, SQLAlchemy) · PostgreSQL · Redis · Kafka · AWS · Kubernetes  · TypeScript
+- I build and run backends for membership, payments and commerce, working mostly in the payment, settlement and order domains.
+- I develop the backend and editor features of an AI image generation service.
+
+**Stack** · Python (FastAPI, SQLAlchemy) · PostgreSQL · Redis · Kafka · AWS · Kubernetes · TypeScript
+
+### Open source
+
+- [webposture](https://github.com/kbj804/webposture): web security and post-quantum (PQC) readiness checks for domains you own. It verifies ownership through DNS before scanning and writes a report, in English or Korean, that maps the results to KISA and ISMS-P criteria. Available on [PyPI](https://pypi.org/project/webposture/).
